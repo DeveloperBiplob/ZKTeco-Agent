@@ -79,7 +79,7 @@ class Agent
         }
 
         $payload = [
-            'device_serial' => 'DEVICE_001',
+            'device_serial' => $this->config['device']['serial'] ?? 'DEVICE_001',
             'logs' => $logs
         ];
 
